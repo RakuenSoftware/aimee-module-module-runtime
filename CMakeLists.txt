@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(aimee_module_module_runtime VERSION 0.1.0 LANGUAGES NONE)
+include(GNUInstallDirs)
+install(DIRECTORY src/ DESTINATION ${CMAKE_INSTALL_DATADIR}/aimee/sources/module-runtime/src)
+install(DIRECTORY docs/ DESTINATION ${CMAKE_INSTALL_DATADIR}/aimee/sources/module-runtime/docs)
