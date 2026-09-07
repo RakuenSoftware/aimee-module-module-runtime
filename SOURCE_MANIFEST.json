@@ -3,6 +3,7 @@
   "module": "module-runtime",
   "classification": "required",
   "execution": "core",
+  "runtime": null,
   "placements": [
     "server",
     "kb"
@@ -10,12 +11,31 @@
   "principal_class": null,
   "principal_ref": null,
   "stages": [],
-  "source_sha256": "3a11ccff16aaecc25317062fea9e1c90e68c8b2c35c4eb2d9cc63be23dd6a6ee",
+  "source_sha256": "051022ec21652c6b8c1bd175a0f56b7b1e46fda18a48060b79ab7e7095884947",
   "owned_files": [
     "src/modules/module-runtime/module.yaml",
     "src/modules/module-runtime/pre_llm_hook.c",
     "src/modules/module-runtime/include/aimee/module-runtime/pre_llm_hook.h",
     "src/tests/test_plugin_c_hook.c",
-    "docs/modules/module-runtime.md"
+    "docs/modules/module-runtime.md",
+    "server-go/modules/module-runtime/identity/identity.go",
+    "server-go/modules/module-runtime/supervisor/supervisor.go",
+    "server-go/modules/module-runtime/supervisor/child_unix.go",
+    "server-go/modules/module-runtime/supervisor/child_windows.go",
+    "server-go/modules/module-runtime/identity/identity_test.go",
+    "server-go/modules/module-runtime/supervisor/supervisor_test.go"
+  ],
+  "repository_files": [
+    "src/modules/module-runtime/module.yaml",
+    "src/modules/module-runtime/pre_llm_hook.c",
+    "src/modules/module-runtime/include/aimee/module-runtime/pre_llm_hook.h",
+    "src/tests/test_plugin_c_hook.c",
+    "docs/modules/module-runtime.md",
+    "server-go/modules/module-runtime/identity/identity.go",
+    "server-go/modules/module-runtime/supervisor/supervisor.go",
+    "server-go/modules/module-runtime/supervisor/child_unix.go",
+    "server-go/modules/module-runtime/supervisor/child_windows.go",
+    "server-go/modules/module-runtime/identity/identity_test.go",
+    "server-go/modules/module-runtime/supervisor/supervisor_test.go"
   ]
 }
